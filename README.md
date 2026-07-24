@@ -237,7 +237,7 @@ python app.py
 
 # 📸 Screenshots
 
-![Bhagavad Gita AI Assistant](screenshots/full_ui.png)
+![Bhagavad Gita AI Assistant](screenshots/full_ui.png.jpeg)
 
 ---
 
